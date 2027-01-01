@@ -1,16 +1,16 @@
 {
   "pro": {
-    "version": "1.8.0",
+    "version": "1.8.1",
     "changelog": [
-      "Initial release"
+      "Improved graph editor",
+      "Fixed launcher bugs",
+      "Added new animation tools"
     ],
     "url": "https://payhip.com/b/W8cdw"
   },
   "free": {
     "version": "1.0.0",
-    "changelog": [
-      "Initial release"
-    ],
+    "changelog": ["Initial release"],
     "url": "https://payhip.com/b/guVtX"
   }
 }
