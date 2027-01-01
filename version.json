@@ -1,16 +1,12 @@
 {
   "pro": {
-    "version": "1.8.0",
-    "changelog": [
-      "Initial release"
-    ],
+    "version": "1.8.1",
+    "changelog": ["Update delivery test. No feature changes."],
     "url": "https://payhip.com/b/W8cdw"
   },
   "free": {
-    "version": "1.0.0",
-    "changelog": [
-      "Initial release"
-    ],
+    "version": "1.0.1",
+    "changelog": ["Update delivery test. No feature changes."],
     "url": "https://payhip.com/b/guVtX"
   }
 }
